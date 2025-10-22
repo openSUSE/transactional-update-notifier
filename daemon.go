@@ -17,13 +17,13 @@ func notify(input string) {
 	submessage := "System has been upgraded, on " +
 		time.Now().Format(time.RFC1123) +
 		" please reboot to take effect."
-	icon := "appointment-soon"
+	icon := "appointment-soon-symbolic"
 
 	if input == "failure" {
 		message = "Update process failed"
 		submessage = "An error was encountered while upgrading on " +
 			time.Now().Format(time.RFC1123)
-		icon = "appointment-missed"
+		icon = "appointment-missed-symbolic"
 	}
 
 	conn, err := dbus.ConnectSessionBus()
